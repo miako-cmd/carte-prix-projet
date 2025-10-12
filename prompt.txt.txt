@@ -1,0 +1,5 @@
+	Prompt IA utilisé
+
+"corrige ce composant HTML/CSS de carte de prix. 
+Il contient des erreurs de mise en page et de syntaxe.
+Rends-le prope, fonctionnel et pret à etre utilisé comme composant réutilisable."
